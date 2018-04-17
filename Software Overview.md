@@ -42,7 +42,7 @@ This window will be displayed after selecting the <b>simulation mode</b> and run
 The following chapters will explain the software architecture, workflow and available configurations in detail. 
 
 <img src="images/overview.png">
-<br><b>Fig. 4.</b> DDRS4PALS software. The green bordered/red filled arrow indicates the <i>play sign</i>. which needs to be pressed to start the acquisition or simulation of detector-output pulses.
+<br><b>Fig. 4.</b> Overview of DDRS4PALS software. The green bordered/red filled arrow indicates the <i>play sign</i>. which needs to be pressed to start the acquisition or simulation of detector-output pulses.
 
 
 
